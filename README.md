@@ -2,6 +2,8 @@
 
 Analysis of 1,338 insurance policies and a machine learning model to predict the amount spent (charges in INR).
 
+Video to Project : https://drive.google.com/file/d/1wdEV2y9xGGeHiMAr2fbv_5jjEuEcjE4_/view?usp=sharing
+
 ## Files
 - Jupyter notebook: analysis, charts and model
 - Two Excel files: price data and personal details, merged on Policy no.
